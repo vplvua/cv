@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>Vasyl Pashko — Fullstack Engineer</title>
+    <title>Vasyl Pashko — AI-Native Fullstack Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -184,6 +184,11 @@
       .job:last-child {
         margin-bottom: 0;
       }
+      /* Довгий блок, якому дозволено переноситись між сторінками */
+      .job.splittable {
+        break-inside: auto;
+        page-break-inside: auto;
+      }
 
       .job-head {
         display: flex;
@@ -296,10 +301,11 @@
         <div>
           <div class="name">
             Vasyl Pashko
-            <span class="role">Fullstack Engineer (Angular + Symfony)</span>
+            <span class="role">AI-Native Fullstack Engineer</span>
           </div>
           <div class="tagline">
-            Spec-Driven Development · Claude Code · AI Agents
+            Agentic Engineering · Spec-Driven Development · Claude Code · AI
+            Software Factory
           </div>
           <div class="contacts">
             Lviv, Ukraine |
@@ -343,68 +349,73 @@
         <h2>Professional Summary</h2>
         <ul class="bullets">
           <li>
-            Fullstack engineer with 4 years of commercial development in
-            Angular, AngularJS and React, plus co-ownership of a PHP/MySQL SaaS
-            platform running in production since 2016 and serving 300+ business
-            clients.
+            Fullstack engineer and SaaS co-owner who ships production software
+            with AI coding agents as the default process: every current project
+            of mine, greenfield and legacy, runs on <b>Claude Code</b> and
+            <b>Spec-Driven Development</b>.
           </li>
           <li>
-            Work AI-first: Spec-Driven Development and Claude Code are my
-            everyday engineering process, not an experiment — from specification
-            and architecture to implementation, review and documentation.
+            Author of <b>sdd-loop</b>, an open-source Claude Code plugin that
+            packages this process as a reusable software factory: coded
+            requirements, vertical slices, blocking verify gates, adversarial
+            maker ≠ checker review and retrospectives that improve the process
+            itself.
           </li>
           <li>
-            Designed application architecture from scratch and introduced a
-            shared AI-assisted development flow into a team, applying it to a
-            full legacy-to-modern rewrite.
+            Used it to take a white-label mobile app and its backend platform
+            <b>from first commit to the App Store and Google Play in 11
+            weeks</b>, integrated with a legacy system of record that serves
+            300+ organisations.
           </li>
           <li>
-            Experience across the full delivery cycle: requirements gathering,
-            payment and messaging integrations, REST API design, Docker-based
-            environments and CI/CD.
+            Own problems end to end: discovery, specification, architecture, build,
+            deployment and monitoring.
           </li>
           <li>
-            Comfortable owning a product end to end — deciding what to build and
-            why, not only how to code it.
+            Client-facing by background: 10 years of B2B sales and public
+            tenders before engineering, so explaining trade-offs, cost and risk
+            to non-technical owners is familiar ground.
           </li>
         </ul>
       </section>
 
-      <!-- ================= AI — ЦЕНТРАЛЬНА СЕКЦІЯ ================= -->
+      <!-- ================= AGENTIC ENGINEERING ================= -->
       <section>
-        <h2>AI-Assisted Engineering</h2>
+        <h2>Agentic Engineering in Practice</h2>
         <ul class="bullets">
           <li>
-            <b>Spec-Driven Development (SDD)</b> as the default workflow:
-            turning a business problem into a technical specification —
-            requirements, design notes, acceptance criteria, edge cases and test
-            scenarios — before any code is generated.
+            <b>Specification first:</b> PRD with stable requirement codes
+            (FR / NFR / TC / BC), ADRs, a capability plan of vertical slices
+            with a shared Definition of Done, a traceability matrix and
+            acceptance criteria — written before any code is generated.
           </li>
           <li>
-            <b>Claude Code</b> as a primary development agent in daily
-            production work: legacy code analysis, refactoring, test generation,
-            technical documentation and fast validation of product hypotheses.
+            <b>Context engineering:</b> CLAUDE.md rules, a memory bank with a
+            session handoff protocol, custom skills, subagents, hooks and MCP,
+            versioned in the repository so the setup is a repeatable process
+            rather than ad-hoc prompting.
           </li>
           <li>
-            <b>Reusable agent configuration</b> — rules, custom commands and
-            skills for agentic IDEs — so AI-assisted development is a repeatable
-            team process rather than ad-hoc prompting.
+            <b>Verification instead of trust:</b> a blocking chain on every
+            commit (format, lint, typecheck, spec validation, unit tests,
+            build, API contract drift, bundle secret scan), plus Playwright,
+            Jest and Maestro end-to-end tests.
           </li>
           <li>
-            <b>Introduced an AI-assisted flow into a working team</b> of four
-            developers: commands, agent configuration and engineering
-            documentation kept in the repository alongside the code, applied to
-            a full legacy-to-modern application rewrite.
+            <b>Maker ≠ checker:</b> every slice is reviewed adversarially on a
+            frozen commit range by a clean-context subagent on a different
+            model. AI-generated code is held to the same standard as human
+            code; accountability stays with the engineer.
           </li>
           <li>
-            <b>Critical review of AI-generated code</b>: architecture, security
-            risks, performance and maintainability. Final accountability for the
-            code stays with the engineer, not with the tool.
+            <b>Measured outcomes:</b> each slice closes with a retrospective —
+            API cost, time, review verdicts, friction — and up to three process
+            fixes applied at once, so the next slice is cheaper.
           </li>
           <li>
-            Working knowledge of <b>MCP</b>, tool calling and LLM integration in
-            products; earlier automation background with the <b>n8n</b> low-code
-            platform (since 2023, before the current agent tooling wave).
+            <b>Right tool for the problem:</b> agentic where the input is
+            unpredictable, deterministic where the result must be reproducible,
+            human in the loop where the decision carries business risk.
           </li>
         </ul>
       </section>
@@ -416,38 +427,37 @@
           <li>
             <span>AI Engineering:</span>
             <span
-              >Claude Code | Spec-Driven Development | Agent Skills, Rules &amp;
-              Commands &amp; Subagents | MCP | Tool Calling | GitHub Copilot |
-              n8n</span
-            >
-          </li>
-          <li>
-            <span>Frontend:</span>
-            <span
-              >Angular (4–20) | AngularJS | React | React Native | TypeScript |
-              NgRx | RxJS | PrimeNG | Tailwind CSS | HTML5/CSS3/SCSS</span
+              >Claude Code (Skills, Subagents, Hooks, Plugins) | Spec-Driven
+              Development | OpenSpec | Context Engineering | MCP | Tool Calling
+              | GitHub Copilot | n8n</span
             >
           </li>
           <li>
             <span>Backend:</span>
             <span
-              >PHP 7/8 | Symfony | Node.js | Next.js | Python | REST API | OOP,
-              SOLID, DRY, KISS</span
-            >
-          </li>
-          <li><span>Databases:</span> <span>MySQL | PostgreSQL</span></li>
-          <li>
-            <span>DevOps:</span>
-            <span
-              >Docker | Linux | Bash | Ansible | AWS | ArgoCD | CI/CD | Nx
-              monorepo</span
+              >Node.js | NestJS | Prisma | PHP 7/8, Symfony | Python | REST API,
+              OpenAPI | MySQL | PostgreSQL</span
             >
           </li>
           <li>
-            <span>Practices:</span>
+            <span>Frontend &amp; Mobile:</span>
             <span
-              >Agile, Scrum, Kanban | Code review | Unit testing (Jasmine/Karma)
-              | Technical documentation</span
+              >Angular (4–20) | React | React Native, Expo | TypeScript | NgRx |
+              RxJS | AngularJS | Tailwind CSS</span
+            >
+          </li>
+          <li>
+            <span>Cloud &amp; DevOps:</span>
+            <span
+              >Docker | AWS | Railway | CI/CD | ArgoCD | Linux, Bash | Ansible |
+              Sentry | Nx monorepo</span
+            >
+          </li>
+          <li>
+            <span>Consulting:</span>
+            <span
+              >Discovery &amp; process mapping | PRD &amp; ADR writing |
+              Architecture | Mentoring | Training &amp; handover</span
             >
           </li>
         </ul>
@@ -457,8 +467,42 @@
       <section>
         <h2>Professional Experience</h2>
 
-        <!-- TODO: підтвердь, чи бекенд Моє ОСББ саме на Symfony — якщо ні, прибери слово нижче -->
         <div class="job">
+          <div class="job-head">
+            <div class="who">
+              <span class="company">sdd-loop</span> -
+              <span class="position">Author, open-source Claude Code plugin</span>
+              <a
+                class="tag"
+                href="https://github.com/vplvua/sdd-loop"
+                target="_blank"
+                rel="noopener"
+                >github.com/vplvua/sdd-loop</a
+              >
+            </div>
+            <div class="dates">July 2026 – Present</div>
+          </div>
+          <ul class="bullets">
+            <li>
+              An installable SDD workflow: a project doctor that audits and
+              scaffolds seven SDD layers, a PRD interviewer, capability slicing,
+              an adversarial reviewer agent, verify-on-commit hooks and
+              post-slice retrospectives; supports multi-repository projects.
+            </li>
+            <li>
+              Extracted from a measured proof of concept: a service desk built
+              in <b>8 slices for $529 of API cost and about 35 minutes of human
+              time</b>, deployed to production with zero incidents; all 8
+              reviews returned real findings that were fixed before release.
+            </li>
+          </ul>
+          <div class="tech">
+            <b>Technologies:</b> Claude Code plugins | Skills | Subagents |
+            Hooks | OpenSpec | Bash | TypeScript
+          </div>
+        </div>
+
+        <div class="job splittable">
           <div class="job-head">
             <div class="who">
               <span class="company">Моє ОСББ</span> -
@@ -469,18 +513,41 @@
           </div>
           <ul class="bullets">
             <li>
-              Co-own a B2B SaaS platform for housing association (ОСББ)
-              accounting and management, used by
-              <b>300+ organisations</b> across Ukraine.
+              Co-own a B2B SaaS platform for housing association accounting and
+              management, used by <b>300+ organisations</b> across Ukraine.
+              Take each customer problem from requirements to production.
             </li>
             <li>
-              Define requirements, write specifications and set priorities
-              myself: from a customer's business problem to a production
-              release.
+              In 2026 designed and built the next-generation platform with
+              agentic SDD: a NestJS API and Angular admin panel in one Nx
+              monorepo, and a <b>white-label React Native app</b> published in
+              both stores for two brands, including the first white-label
+              client.
+            </li>
+            <li>
+              Integrated the new platform with the legacy PHP/MySQL
+              <b>system of record</b>: read-only access through a column
+              allowlist and a legacy API adapter. Shipped payments (Portmone),
+              e-voting with digital signature (Dubidoc), chats, SMS OTP login,
+              FCM/APNs push and Sentry monitoring.
+            </li>
+            <li>
+              <b>Measured delivery:</b> 23 of 35 planned slices and 226 of 302
+              coded requirements closed in 15 weeks across 405 logged agent
+              sessions, for about $3,000 at API prices (~$105 per slice) —
+              tracked on a progress dashboard with a cost and deadline
+              forecast, backed by 85+ ADRs.
+            </li>
+            <li>
+              Built a Claude Code skill for client onboarding: the agent parses
+              each client's free-form Excel files, a deterministic script
+              generates validated SQL, and a person approves anomalies and runs
+              the import.
             </li>
           </ul>
           <div class="tech">
-            <b>Technologies:</b> PHP | MySQL | Next.js | Docker
+            <b>Technologies:</b> NestJS | Prisma | MySQL | Angular | Nx | React
+            Native, Expo | Docker | Railway | Sentry | PHP
           </div>
         </div>
 
@@ -495,32 +562,25 @@
           </div>
           <ul class="bullets">
             <li>
-              Develop a healthcare platform: medical services for laboratories
-              and a patient-facing mobile application.
+              Develop a healthcare platform: laboratory information system,
+              reception and CRM web applications, and a patient-facing mobile
+              app.
             </li>
             <li>
-              Built
-              <b
-                >video consultations between patients and doctors from
-                scratch</b
-              >
-              on Agora — delivered in both the web doctor's cabinet and the
-              React Native mobile app.
+              <b>Brought SDD to three long-lived legacy React codebases:</b>
+              reverse-engineered PRDs and domain glossaries, architecture and
+              undocumented-behaviour notes verified against the code, a memory
+              bank, and a spec-per-task flow with manual verification plans.
             </li>
             <li>
-              Redesigned the doctor's cabinet interface, reworking screen
-              structure and component architecture.
-            </li>
-            <li>
-              Work on long-lived production systems where reliability outweighs
-              new features: refactoring, bug fixing and incremental improvements
-              across web and mobile.
+              Built <b>video consultations between patients and doctors from
+              scratch</b> on Agora, in both the web doctor's cabinet and the
+              React Native app.
             </li>
           </ul>
-          <!-- TODO: чим саме зроблено відео — WebRTC напряму, чи вендор (Twilio / Agora / LiveKit / Daily)? Впиши нижче. -->
           <div class="tech">
             <b>Technologies:</b> React | React Native | TypeScript | REST API |
-            Git
+            Agora | Claude Code
           </div>
         </div>
 
@@ -529,40 +589,32 @@
             <div class="who">
               <span class="company">LeadQuizzes</span> -
               <span class="position">Frontend Developer (Angular)</span>
-              <span class="tag">Part-time, remote</span>
+              <span class="tag">Full-time, remote</span>
             </div>
-            <div class="dates">August 2024 – Present</div>
+            <div class="dates">August 2024 – September 2026</div>
           </div>
           <ul class="bullets">
             <li>
               <b>Designed the architecture from scratch</b> for a full rewrite
-              of a legacy Angular 4 product onto a modern Angular 20 / Nx
-              monorepo stack, and led the migration from its first commit.
+              of a legacy Angular 4 product onto Angular 20 / Nx, and led the
+              migration from its first commit.
             </li>
             <li>
               <b>Set up the team's AI-assisted development flow</b> for that
               rewrite: custom commands, agent rules and engineering
-              documentation versioned in the repository next to the code, so
-              every developer worked from the same AI setup instead of ad-hoc
-              prompting.
+              documentation versioned next to the code, so four developers
+              worked from the same AI setup; mentored three juniors through the
+              migration.
             </li>
             <li>
-              Mentored three junior developers through the migration — defined
-              conventions, reviewed their work and unblocked them.
-            </li>
-            <li>
-              Maintain a legacy <b>PHP 7 / Symfony 3</b> backend: adjust
-              endpoints and data contracts so new frontend functionality can
-              ship without a full backend rewrite.
-            </li>
-            <li>
-              Resolve security vulnerabilities and dependency upgrades, and
-              troubleshoot CI/CD and ArgoCD deployment issues.
+              Maintain a legacy PHP 7 / Symfony 3 backend, resolve security
+              vulnerabilities and troubleshoot CI/CD and ArgoCD deployments on
+              AWS.
             </li>
           </ul>
           <div class="tech">
-            <b>Technologies:</b> Angular 4–20 | Nx | TypeScript | RxJS |
-            Transloco | PHP 7 | Symfony 3 | AWS | ArgoCD | BitBucket | Jira
+            <b>Technologies:</b> Angular 4–20 | Nx | TypeScript | RxJS | PHP 7 |
+            Symfony 3 | AWS | ArgoCD
           </div>
         </div>
 
@@ -577,14 +629,9 @@
           <ul class="bullets">
             <li>
               Built a frontend from scratch on Angular 17 with PrimeNG and NgRx,
-              including application architecture decisions.
+              including its architecture.
             </li>
-            <li>Covered functionality with unit tests in Jasmine/Karma.</li>
           </ul>
-          <div class="tech">
-            <b>Technologies:</b> Angular 17 | PrimeNG | NgRx | RxJS | Azure Git
-            | Jasmine/Karma
-          </div>
         </div>
 
         <div class="job">
@@ -597,28 +644,25 @@
           </div>
           <ul class="bullets">
             <li>
-              Developed features for a CTRM (commodity trading and risk
-              management) system on AngularJS, and contributed to backend tasks
-              to deliver fullstack solutions.
+              Developed features for a commodity trading and risk management
+              (CTRM) system on AngularJS, with backend tasks where a feature
+              needed them.
             </li>
             <li>
-              Led integrations between GrainTrack and client systems end to end
-              using the n8n low-code platform.
+              <b>Led integrations between GrainTrack and client systems end to
+              end</b> on the n8n automation platform, and recorded tutorials
+              that let the support team handle simple integrations without
+              developers.
             </li>
             <li>
-              Handled DevOps work: server administration, bash scripting, Docker
-              and Ansible deployments; resolved critical backup and disk-space
-              issues that were causing downtime.
-            </li>
-            <li>
-              Onboarded new team members and recorded a series of n8n tutorials
-              that enabled the support team to handle simple integrations
-              without developers.
+              Handled DevOps work: Linux administration, Docker and Ansible
+              deployments; fixed backup and disk-space issues that were causing
+              downtime.
             </li>
           </ul>
           <div class="tech">
-            <b>Technologies:</b> Angular | AngularJS | RxJS | Ionic | Storybook
-            | Figma | n8n | Linux, Bash, Docker, Ansible
+            <b>Technologies:</b> AngularJS | Angular | RxJS | n8n | Linux, Bash,
+            Docker, Ansible
           </div>
         </div>
 
@@ -632,15 +676,9 @@
           </div>
           <ul class="bullets">
             <li>
-              Angular developer on GreenCity, a gamified eco-lifestyle product;
-              worked in a 7-person frontend team alongside QA, backend
-              developers and business analysts under Scrum.
+              Angular developer on GreenCity in a 7-person Scrum frontend team.
             </li>
           </ul>
-          <div class="tech">
-            <b>Technologies:</b> Angular 8 | TypeScript | RxJS | Angular
-            Material | Jasmine/Karma | GitHub
-          </div>
         </div>
 
         <div class="job">
@@ -654,18 +692,14 @@
           </div>
           <ul class="bullets">
             <li>
-              Opened and ran the company's western-region office from scratch in
-              B2B wholesale; grew sales every year and won public tenders with
-              the National Bank of Ukraine, Energoatom and other major state
-              organisations. This is where my habit of starting from the
-              customer's problem comes from.
+              Opened and ran the western-region office from scratch in B2B
+              wholesale; won public tenders with the National Bank of Ukraine
+              and Energoatom. Ten years of discovery, negotiation and
+              expectation management with decision makers.
             </li>
           </ul>
         </div>
       </section>
-
-      <!-- Розрив другої сторінки. -->
-      <!-- <div class="page-break"></div> -->
 
       <!-- ================= ОСВІТА ================= -->
       <section>
@@ -681,18 +715,12 @@
           </li>
           <li>
             <b>Agentic Engineering for New Projects</b> — fwdays, July 2026
-            <span class="verify"
-              >·
-              https://study.fwdays.com/uk/verifycertificate/?uuid=c21d7df4-815f-40e7-88f0-291ced8bb394</span
-            >
+            <span class="verify">· <a href="https://study.fwdays.com/uk/verifycertificate/?uuid=c21d7df4-815f-40e7-88f0-291ced8bb394">study.fwdays.com/verify · c21d7df4</a></span>
           </li>
           <li>
             <b>Rules, Commands and Skills for Agentic IDE</b> — fwdays, January
             2026
-            <span class="verify"
-              >·
-              https://study.fwdays.com/uk/verifycertificate/?uuid=c70929fe-f329-4978-8060-e6b7ac3d429f</span
-            >
+            <span class="verify">· <a href="https://study.fwdays.com/uk/verifycertificate/?uuid=c70929fe-f329-4978-8060-e6b7ac3d429f">study.fwdays.com/verify · c70929fe</a></span>
           </li>
           <li>
             DevOps and Kubernetes. Practical Intensive+ — GlobalLogic &amp;
@@ -700,10 +728,6 @@
           </li>
           <li>
             Linux Fundamentals — The Linux Foundation / Prometheus, March 2024
-          </li>
-          <li>
-            ScriptJedi42: advanced JavaScript — OOP, functional and asynchronous
-            programming, August 2022
           </li>
         </ul>
       </section>
@@ -722,7 +746,7 @@
         </ul>
       </section>
 
-      <div class="version">v4.0</div>
+      <div class="version">v5.0</div>
     </div>
   </body>
 </html>
